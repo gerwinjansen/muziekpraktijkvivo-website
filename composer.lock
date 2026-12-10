@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "97610d8efc28545add0a52657f73ea47",
+    "content-hash": "a85531a5f603c55cdfe37f4ea7c95a29",
     "packages": [
         {
             "name": "composer/installers",
@@ -1082,15 +1082,15 @@
         },
         {
             "name": "wp-plugin/otter-blocks",
-            "version": "3.2.14",
+            "version": "3.2.15",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/otter-blocks/",
-                "reference": "tags/3.2.14"
+                "reference": "tags/3.2.15"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/otter-blocks.3.2.14.zip"
+                "url": "https://downloads.wordpress.org/plugin/otter-blocks.3.2.15.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1109,7 +1109,7 @@
                 "issues": "https://wordpress.org/support/plugin/otter-blocks",
                 "source": "https://plugins.svn.wordpress.org/otter-blocks"
             },
-            "time": "2026-12-01T18:55:46+00:00"
+            "time": "2026-12-10T15:10:37+00:00"
         },
         {
             "name": "wp-plugin/wp-youtube-lyte",
