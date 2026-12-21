@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b09e9176c02540e42a4918809c92d37f",
+    "content-hash": "8908699515aeb640bc21d7f5d974bec9",
     "packages": [
         {
             "name": "composer/installers",
@@ -1139,15 +1139,15 @@
         },
         {
             "name": "wp-plugin/wpforms-lite",
-            "version": "2.0.5.3",
+            "version": "2.0.6",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wpforms-lite/",
-                "reference": "tags/2.0.5.3"
+                "reference": "tags/2.0.6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wpforms-lite.2.0.5.3.zip"
+                "url": "https://downloads.wordpress.org/plugin/wpforms-lite.2.0.6.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1166,7 +1166,7 @@
                 "issues": "https://wordpress.org/support/plugin/wpforms-lite",
                 "source": "https://plugins.svn.wordpress.org/wpforms-lite"
             },
-            "time": "2026-12-03T12:06:12+00:00"
+            "time": "2026-12-17T12:10:09+00:00"
         },
         {
             "name": "wp-theme/neve",
