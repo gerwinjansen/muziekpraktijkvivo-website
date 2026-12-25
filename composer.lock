@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a2e238b4f6ee1f1da1d9f5833f35631c",
+    "content-hash": "248a62832289f2baf4871b32b89d7284",
     "packages": [
         {
             "name": "composer/installers",
@@ -1108,15 +1108,15 @@
         },
         {
             "name": "wp-plugin/wp-youtube-lyte",
-            "version": "1.7.32",
+            "version": "1.8.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-youtube-lyte/",
-                "reference": "tags/1.7.32"
+                "reference": "tags/1.8.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-youtube-lyte.1.7.32.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-youtube-lyte.1.8.0.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1135,7 +1135,7 @@
                 "issues": "https://wordpress.org/support/plugin/wp-youtube-lyte",
                 "source": "https://plugins.svn.wordpress.org/wp-youtube-lyte"
             },
-            "time": "2026-08-07T19:26:16+00:00"
+            "time": "2026-12-25T17:30:34+00:00"
         },
         {
             "name": "wp-plugin/wpforms-lite",
