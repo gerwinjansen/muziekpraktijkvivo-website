@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a2e238b4f6ee1f1da1d9f5833f35631c",
+    "content-hash": "fdf3645da37314855d5d2f0526bdf48a",
     "packages": [
         {
             "name": "composer/installers",
@@ -1170,15 +1170,15 @@
         },
         {
             "name": "wp-theme/neve",
-            "version": "4.2.21",
+            "version": "4.2.22",
             "source": {
                 "type": "svn",
                 "url": "https://themes.svn.wordpress.org/neve/",
-                "reference": "4.2.21"
+                "reference": "4.2.22"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/theme/neve.4.2.21.zip"
+                "url": "https://downloads.wordpress.org/theme/neve.4.2.22.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1192,7 +1192,7 @@
                 "issues": "https://wordpress.org/support/theme/neve",
                 "source": "https://themes.svn.wordpress.org/neve"
             },
-            "time": "2026-12-11T17:25:36+00:00"
+            "time": "2026-12-28T17:50:36+00:00"
         }
     ],
     "packages-dev": [],
